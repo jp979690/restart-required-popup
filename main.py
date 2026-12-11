@@ -10,8 +10,11 @@ POPUP = {
 }
 
 
+ORDER = ("headline", "body", "button")
+
+
 def popup_line():
-    return " ".join((POPUP["headline"], POPUP["body"], POPUP["button"]))
+    return " ".join(POPUP[key] for key in ORDER)
 
 
 def main():
